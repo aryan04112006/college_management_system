@@ -1,0 +1,1 @@
+</section><footer>SRTTC · College Management System</footer></div></body></html>
